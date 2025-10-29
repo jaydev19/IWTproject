@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Repository | Hyper Space</title>
+    <style>
+        @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap");
+        
+        body {
+            font-family: "Poppins", sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.4;
+            
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 24px auto;
+            padding: 0 16px;
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 32px;
+        }
+
+        h1 {
+            font-size: 32px;
+            color: #0366d6;
+        }
+
+        .search-bar {
+            margin-bottom: 24px;
+        }
+
+        .search-input {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #dfe6ee;
+            border-radius: 6px;
+            font-size: 16px;
+        }
+
+        .repository-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 24px;
+        }
+
+        .repository-item {
+            background: #f8f9fb;
+            border: 1px solid #eef2f6;
+            border-radius: 8px;
+            padding: 16px;
+            transition: transform 0.2s;
+        }
+
+        .repository-item:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+        }
+
+        .repository-item h3 {
+            margin: 0 0 8px 0;
+            color: #0366d6;
+        }
+
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 12px;
+        }
+
+        .tag {
+            background: #e1ecf4;
+            color: #0366d6;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 12px;
+        }
+
+        .upload-btn {
+            background: #0366d6;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 500;
+        }
+
+        .upload-btn:hover {
+            background: #0256b9;
+        }
+
+        .filters {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+
+        select {
+            padding: 8px;
+            border: 1px solid #dfe6ee;
+            border-radius: 6px;
+            background: white;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>E-Repository</h1>
+            <button class="upload-btn">Upload Resource</button>
+        </header>
+
+        <div class="search-bar">
+            <input type="text" class="search-input" placeholder="Search resources...">
+        </div>
+
+        <div class="filters">
+            <select name="subject">
+                <option value="">All Subjects</option>
+                <option value="math">Mathematics</option>
+                <option value="physics">Physics</option>
+                <option value="chemistry">Chemistry</option>
+                <option value="computer">Computer Science</option>
+            </select>
+
+            <select name="type">
+                <option value="">All Types</option>
+                <option value="pdf">PDF Documents</option>
+                <option value="video">Video Lectures</option>
+                <option value="presentation">Presentations</option>
+                <option value="notes">Notes</option>
+            </select>
+        </div>
+
+        <div class="repository-grid">
+            <div class="repository-item">
+                <h3>Calculus Fundamentals</h3>
+                <p>Comprehensive guide to differential and integral calculus</p>
+                <div class="tags">
+                    <span class="tag">Mathematics</span>
+                    <span class="tag">PDF</span>
+                </div>
+            </div>
+
+            <div class="repository-item">
+                <h3>Data Structures Tutorial</h3>
+                <p>Video series covering basic to advanced data structures</p>
+                <div class="tags">
+                    <span class="tag">Computer Science</span>
+                    <span class="tag">Video</span>
+                </div>
+            </div>
+
+            <div class="repository-item">
+                <h3>Quantum Physics Notes</h3>
+                <p>Lecture notes on quantum mechanics and wave theory</p>
+                <div class="tags">
+                    <span class="tag">Physics</span>
+                    <span class="tag">Notes</span>
+                </div>
+            </div>
+
+            <div class="repository-item">
+                <h3>Organic Chemistry Slides</h3>
+                <p>Presentation slides covering organic compounds and reactions</p>
+                <div class="tags">
+                    <span class="tag">Chemistry</span>
+                    <span class="tag">Presentation</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

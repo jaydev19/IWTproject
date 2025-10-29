@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hyper Space</title>
+  </head>
+  <body>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Martel+Sans:wght@200;300;400;600;700;800;900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+      body {
+        margin: 0;
+        padding: 0;
+        background-color: #e5e5f7;
+        opacity: 0.8;
+        background-image: radial-gradient(#444cf7 0.5px, #e5e5f7 0.5px);
+        background-size: 10px 10px;
+      }
+      .container {
+        max-width: 1000px;
+        margin: 24px auto;
+        font-family: "poppins";
+        line-height: 1.4;
+        padding: 0 16px;
+      }
+      .container h1 {
+        font-size: 55px;
+      }
+      header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 6px;
+        flex-wrap: wrap;
+      }
+      nav a {
+        margin: 0 8px;
+        color: #0366d6;
+        text-decoration: none;
+        font-weight: 600;
+      }
+      nav a:hover {
+        text-decoration: underline;
+      }
+      .hero {
+        display: flex;
+        gap: 24px;
+        align-items: center;
+        margin-top: 18px;
+        flex-wrap: wrap;
+      }
+      .hero img {
+        max-width: 480px;
+        width: 100%;
+        height: auto;
+        border-radius: 8px;
+        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+      }
+      .card {
+        background: #f8f9fb;
+        padding: 18px;
+        border-radius: 8px;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+      }
+      .features {
+        display: flex;
+        gap: 12px;
+        flex-wrap: wrap;
+        margin-top: 12px;
+      }
+      .feature {
+        flex: 1 1 220px;
+        padding: 12px;
+        border-radius: 6px;
+        background: #fff;
+        border: 1px solid #eef2f6;
+      }
+      form {
+        max-width: 360px;
+        margin-top: 12px;
+      }
+      label {
+        display: block;
+        font-size: 13px;
+        margin: 8px 0 4px;
+      }
+      input[type="text"],
+      input[type="password"] {
+        width: 100%;
+        padding: 8px;
+        border: 1px solid #dfe6ee;
+        border-radius: 6px;
+      }
+      .actions {
+        display: flex;
+        gap: 8px;
+        align-items: center;
+        margin-top: 12px;
+      }
+      button:hover {
+        transform: scale(1.05);
+        transition: all 0.3s ease-in-out;
+      }
+      button.register {
+        border: #0366d6;
+        border-radius: 6px;
+      }
+      button.login {
+        background: #0366d6;
+        color: #fff;
+        border: none;
+        padding: 10px 14px;
+        border-radius: 6px;
+        cursor: pointer;
+      }
+      a.register {
+        display: inline-block;
+        padding: 10px 14px;
+        color: #0366d6;
+        text-decoration: none;
+        font-weight: 600;
+      }
+      footer {
+        margin-top: 26px;
+        font-size: 13px;
+        color: #5b6b79;
+      }
+    </style>
+
+    <div class="container">
+      <header>
+        <h1>HYPER SPACE</h1>
+        <nav>
+          <a href="e-exam.html">E-Exam</a>
+          <a href="opeforum.html" target="_blank">Open Forum</a>
+          <a href="repository.html" target="_blank">E-Repository</a>
+          <a href="mywall.html" target="_blank">MyWall</a>
+        </nav>
+      </header>
+
+      <section class="hero">
+        <div class="card" style="flex: 1 1 420px">
+          <h2>Learn. Share. Assess.</h2>
+          <p>
+            Hyper Space is an education platform built for students, instructors
+            and institutions. Run secure online exams, share resources in a
+            centralized e-repository, discuss ideas in the open forum and keep a
+            personal activity feed on MyWall.
+          </p>
+
+          <div class="features" aria-label="features">
+            <div class="feature">
+              <strong>Secure Assessments</strong>
+              <div>Proctored, timed and auto-scored e-exams.</div>
+            </div>
+            <div class="feature">
+              <strong>Resource Hub</strong>
+              <div>Upload and search course materials in the repository.</div>
+            </div>
+            <div class="feature">
+              <strong>Community</strong>
+              <div>
+                Ask questions, start threads and collaborate in the forum.
+              </div>
+            </div>
+          </div>
+
+          <form action="/login" method="post" aria-label="login form">
+            <label for="user">Username or Email</label>
+            <input
+              id="user"
+              name="user"
+              type="text"
+              placeholder="example@gmail.com"
+            />
+
+            <label for="pass">Password</label>
+            <input id="pass" name="password" type="password" required />
+
+            <div class="actions">
+              <button type="submit" class="login">Login</button>
+              <button class="register">
+                <a
+                  href="registration.html"
+                  target="_blank"
+                  class="register"
+                  role="button"
+                  >Register</a
+                >
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <img
+          src="/images/image1.png"
+          alt="Illustration showing online education and collaboration"
+        />
+      </section>
+
+      <footer>
+        <div
+          style="
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 12px;
+            margin-top: 16px;
+          "
+        >
+          <div style="min-width: 220px">
+            <div>
+              Trusted by learners and educators — built to make teaching and
+              assessment simple.
+            </div>
+            <div style="margin-top: 8px">
+              Need help? <a href="contact.html">Contact support</a>
+            </div>
+          </div>
+
+          <nav
+            aria-label="footer links"
+            style="
+              display: flex;
+              gap: 10px;
+              align-items: center;
+              flex-wrap: wrap;
+            "
+          >
+            <a href="about.html">About</a>
+            <a href="help.html">Help Center</a>
+            <a href="privacy.html">Privacy</a>
+            <a href="terms.html">Terms</a>
+            <a href="sitemap.xml">Sitemap</a>
+          </nav>
+
+          <div style="min-width: 160px; text-align: right; color: #5b6b79">
+            &copy; 2025 Hyper Space
+          </div>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>

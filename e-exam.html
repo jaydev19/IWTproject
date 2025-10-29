@@ -1,0 +1,188 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>e-Exam | HyperSpace</title>
+
+  <style>
+    @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap");
+
+    body {
+        font-family: "Poppins", sans-serif;
+        padding: 35px;
+        line-height: 1.4;
+    }
+
+    .container {
+        max-width: 1000px;
+        margin: 24px auto;
+        padding: 0 16px;
+    }
+
+    #header {
+        background-color: #fff;
+        padding: 25px;
+        text-align: center;
+        border-bottom: 1px solid #eef2f6;
+    }
+
+    #header h1 {
+        font-size: 32px;
+        color: #0366d6;
+        margin: 0;
+    }
+
+    .section-title {
+        font-size: 24px;
+        color: #0366d6;
+        margin: 24px 0;
+    }
+
+    #description {
+        background: #f8f9fb;
+        padding: 18px;
+        border-radius: 8px;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.200);
+        margin: 24px 0;
+    }
+
+    #exam-table {
+        margin: 24px 0;
+    }
+
+    table {
+        width: 100%;
+        background: #fff;
+        border-radius: 8px;
+        overflow: hidden;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.200);
+    }
+
+    th {
+        background-color: #0366d6;
+        color: white;
+        padding: 12px;
+        text-align: left;
+    }
+
+    td {
+        padding: 12px;
+        border-bottom: 1px solid #eef2f6;
+    }
+
+    #login-box {
+        background: #f8f9fb;
+        padding: 24px;
+        border-radius: 8px;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.200);
+        max-width: 360px;
+        margin: 24px auto;
+    }
+
+    input[type="text"],
+    input[type="password"] {
+        width: 100%;
+        padding: 8px;
+        border: 1px solid #dfe6ee;
+        border-radius: 6px;
+        margin: 4px 0 12px;
+    }
+
+    button {
+        background: #0366d6;
+        color: white;
+        border: none;
+        padding: 10px 14px;
+        border-radius: 6px;
+        cursor: pointer;
+        font-weight: 500;
+        transition: all 0.3s ease-in-out;
+    }
+
+    button:hover {
+        transform: scale(1.05);
+    }
+
+    #footer {
+        text-align: center;
+        padding: 20px;
+        background: #f8f9fb;
+        border-top: 1px solid #eef2f6;
+        margin-top: 40px;
+    }
+
+    #footer a {
+        color: #0366d6;
+        text-decoration: none;
+        font-weight: 600;
+    }
+
+    #footer a:hover {
+        text-decoration: underline;
+    }
+</style>
+</head>
+
+<body>
+  <div id="header">
+    <h1>E-Exam Portal</h1>
+    <p>HyperSpace’s digital assessment platform</p>
+  </div>
+
+  <div id="description">
+    <p>
+      Welcome to the <strong>e-Exam</strong> module — your gateway to seamless online assessments.
+      This section provides students with a digital environment for taking quizzes and tests from anywhere.
+      Future updates will include timed exams, instant grading, and live performance tracking.
+    </p>
+  </div>
+
+  <h2 class="section-title">Upcoming Exams</h2>
+  <div id="exam-table">
+    <table>
+      <tr>
+        <th>Exam Name</th>
+        <th>Date</th>
+        <th>Duration</th>
+        <th>Status</th>
+      </tr>
+      <tr>
+        <td>HTML Fundamentals</td>
+        <td>12-Nov-2025</td>
+        <td>30 mins</td>
+        <td>Scheduled</td>
+      </tr>
+      <tr>
+        <td>CSS Basics</td>
+        <td>20-Nov-2025</td>
+        <td>45 mins</td>
+        <td>Upcoming</td>
+      </tr>
+      <tr>
+        <td>JavaScript Essentials</td>
+        <td>05-Dec-2025</td>
+        <td>60 mins</td>
+        <td>Pending</td>
+      </tr>
+    </table>
+  </div>
+
+  <h2 class="section-title">Student Login</h2>
+  <div id="login-box">
+    <form>
+      <label for="user">Username:</label><br>
+      <input type="text" id="user" name="user" placeholder="Enter username"><br>
+      <label for="pass">Password:</label><br>
+      <input type="password" id="pass" name="pass" placeholder="Enter password"><br><br>
+      <button>Login</button>
+    </form>
+  </div>
+
+
+  <div id="footer">
+    <a href="home.html">← Back to Home</a>
+  </div>
+</body>
+</html>
