@@ -8,6 +8,15 @@
   <body>
     <style>
       @import url("https://fonts.googleapis.com/css2?family=Martel+Sans:wght@200;300;400;600;700;800;900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+      body {
+        margin: 0;
+        padding: 0;
+        background-color: #e5e5f7;
+        opacity: 0.8;
+        background-image: radial-gradient(#444cf7 0.5px, #e5e5f7 0.5px);
+        background-size: 10px 10px;
+      }
       .container {
         max-width: 1000px;
         margin: 24px auto;
@@ -124,9 +133,9 @@
         <h1>HYPER SPACE</h1>
         <nav>
           <a href="e-exam.html">E-Exam</a>
-          <a href="opeforum.html">Open Forum</a>
-          <a href="e-repository.html">E-Repository</a>
-          <a href="mywall.html">MyWall</a>
+          <a href="opeforum.html" target="_blank">Open Forum</a>
+          <a href="repository.html" target="_blank">E-Repository</a>
+          <a href="mywall.html" target="_blank">MyWall</a>
         </nav>
       </header>
 
@@ -159,7 +168,12 @@
 
           <form action="/login" method="post" aria-label="login form">
             <label for="user">Username or Email</label>
-            <input id="user" name="user" type="text" placeholder="example@gmail.com" />
+            <input
+              id="user"
+              name="user"
+              type="text"
+              placeholder="example@gmail.com"
+            />
 
             <label for="pass">Password</label>
             <input id="pass" name="password" type="password" required />
@@ -167,7 +181,11 @@
             <div class="actions">
               <button type="submit" class="login">Login</button>
               <button class="register">
-                <a href="register.html" class="register" role="button"
+                <a
+                  href="registration.html"
+                  target="_blank"
+                  class="register"
+                  role="button"
                   >Register</a
                 >
               </button>
@@ -176,7 +194,7 @@
         </div>
 
         <img
-          src="/IWTproject/images/image1.png"
+          src="/images/image1.png"
           alt="Illustration showing online education and collaboration"
         />
       </section>
