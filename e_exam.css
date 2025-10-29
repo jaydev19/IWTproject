@@ -1,0 +1,86 @@
+/* External CSS file for CampusConnect */
+
+/* Import modern, professional Google font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+/* Element Selector */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f9fafc;
+  margin: 0;
+  padding: 0;
+  color: #2d2d2d;
+  line-height: 1.6;
+}
+
+/* Class Selector */
+.section-title {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  font-size: 1.8rem;
+  color: #1e2a38;
+  text-align: center;
+  margin-bottom: 20px;
+  letter-spacing: 0.5px;
+}
+
+/* ID Selector */
+#header h1 {
+  letter-spacing: 1px;
+  font-size: 2rem;
+  color: #2e3c55;
+  font-weight: 600;
+  text-align: center;
+  margin-top: 30px;
+}
+
+#login-box input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+
+#login-box input:focus {
+  outline: none;
+  border-color: #4a7df0;
+  box-shadow: 0 0 6px rgba(74, 125, 240, 0.4);
+}
+
+/* Footer Link Hover */
+#footer a {
+  color: #4a7df0;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+#footer a:hover {
+  text-decoration: underline;
+  color: #2f5fd8;
+}
+
+/* Optional subtle enhancement for overall polish */
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+button {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  background-color: #4a7df0;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background-color: #2f5fd8;
+}
